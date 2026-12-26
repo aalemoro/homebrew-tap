@@ -1,6 +1,6 @@
 cask "concha" do
-  version "1.0.0"
-  sha256 "8025b6c798f82e95b28516ae0766d2f8812c526251f3d52eed6c73dc2c37870f"
+  version "1.0.1"
+  sha256 "4598be8c96f4920b4d1cf14d9ab2166f05340d0208624580e51dc987ee2df5ec"
 
   url "https://github.com/aalemoro/Concha/releases/download/v#{version}/Concha-#{version}-macOS.zip"
   name "Concha"
