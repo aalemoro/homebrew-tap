@@ -8,7 +8,7 @@ Casks for my macOS apps.
 brew install --cask aalemoro/tap/rota
 ```
 
-**[Deskterm](https://github.com/aalemoro/Deskterm)** — a terminal that is always there: a widget on the desktop, and a drawer that slides out of the screen edge (formerly Concha)
+**[Deskterm](https://github.com/aalemoro/Deskterm)** — a terminal that is always there: a widget on the desktop, and one that grows out of the screen edge (formerly Concha)
 
 ```bash
 brew install --cask aalemoro/tap/deskterm
