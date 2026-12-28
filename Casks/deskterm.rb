@@ -1,6 +1,6 @@
 cask "deskterm" do
-  version "2.0.0"
-  sha256 "bb763c651ee882e99857287cb552d7c5c79e4648cd3447f9e8893baa2c5fa5ea"
+  version "2.1.0"
+  sha256 "27feace3226611cf99988a2a48aba199c2527639cadf093f6612adad92e2a8a8"
 
   url "https://github.com/aalemoro/Deskterm/releases/download/v#{version}/Deskterm-#{version}-macOS.zip"
   name "Deskterm"
